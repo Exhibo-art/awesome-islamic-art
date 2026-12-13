@@ -1,0 +1,6 @@
+title: Awesome Islamic Art
+description: Free resources for the art and architecture of the Islamic world and the wider Middle East and North Africa. Maintained by Exhibo, a global art and culture platform.
+url: https://exhibo-art.github.io
+baseurl: /awesome-islamic-art
+exclude:
+  - preview.html
