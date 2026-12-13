@@ -103,7 +103,7 @@ A reception room from a Damascus house. One of the earliest nearly complete inte
 <td width="230"><a href="https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Palace"><img src="media/works/dagger.jpg" alt="The Topkapı Dagger" width="220" height="165"></a></td>
 <td><b><a href="https://www.millisaraylar.gov.tr/Lokasyon/2/Topkapi-Palace">The Topkapı Dagger</a></b><br>
 <sub>Istanbul, 1746 to 1747 · <a href="https://exhibo.art/museums/istanbul/topkapi-palace">Topkapı Palace, Istanbul</a></sub><br><br>
-Made as Sultan Mahmud I's gift to Nader Shah of Iran. The shah was killed before it arrived, so it went back to the palace treasury. Three large emeralds on the hilt, a London-made watch in the top.</td>
+Made as Sultan Mahmud I's gift to Nader Shah of Iran. The shah was killed before it arrived, so it went back to the palace treasury. Three large emeralds on the hilt, a watch set into the top.</td>
 </tr>
 <tr>
 <td width="230"><a href="https://collection.louvreabudhabi.ae/en/object/young-emir-studying"><img src="media/works/emir.jpg" alt="Osman Hamdi Bey, Young Emir Studying" width="220" height="165"></a></td>
